@@ -3,4 +3,4 @@ Select customer_number
 From Orders
 Group by customer_number
 Order by Count(order_number) Desc
-Limit 1
+Limit 1 ;
