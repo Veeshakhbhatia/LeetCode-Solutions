@@ -19,4 +19,5 @@ My Python and SQL problem-solving journey
 | [0627-swap-sex-of-employees](https://github.com/Veeshakhbhatia/LeetCode-Solutions/tree/master/0627-swap-sex-of-employees) |
 | [1050-actors-and-directors-who-cooperated-at-least-three-times](https://github.com/Veeshakhbhatia/LeetCode-Solutions/tree/master/1050-actors-and-directors-who-cooperated-at-least-three-times) |
 | [1068-product-sales-analysis-i](https://github.com/Veeshakhbhatia/LeetCode-Solutions/tree/master/1068-product-sales-analysis-i) |
+| [1084-sales-analysis-iii](https://github.com/Veeshakhbhatia/LeetCode-Solutions/tree/master/1084-sales-analysis-iii) |
 <!---LeetCode Topics End-->
