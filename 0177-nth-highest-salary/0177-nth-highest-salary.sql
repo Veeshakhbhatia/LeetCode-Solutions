@@ -1,11 +1,14 @@
 CREATE FUNCTION getNthHighestSalary(N INT) RETURNS INT
 BEGIN
-    SET N = N - 1;
-
     RETURN (
-        SELECT DISTINCT salary
-        FROM Employee
-        ORDER BY salary DESC
-        LIMIT N, 1
+        SELECT salary
+        FROM (
+            SELECT
+                salary,
+                DENSE_RANK() OVER (ORDER BY salary DESC) AS rnk
+            FROM Employee
+        ) AS temp
+        WHERE rnk = N
+        LIMIT 1
     );
 END
