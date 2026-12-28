@@ -27,6 +27,7 @@ My Python and SQL problem-solving journey
 |  |
 | ------- |
 | [0292-nim-game](https://github.com/Veeshakhbhatia/LeetCode-Solutions/tree/master/0292-nim-game) |
+| [0412-fizz-buzz](https://github.com/Veeshakhbhatia/LeetCode-Solutions/tree/master/0412-fizz-buzz) |
 | [1025-divisor-game](https://github.com/Veeshakhbhatia/LeetCode-Solutions/tree/master/1025-divisor-game) |
 | [2119-a-number-after-a-double-reversal](https://github.com/Veeshakhbhatia/LeetCode-Solutions/tree/master/2119-a-number-after-a-double-reversal) |
 | [2235-add-two-integers](https://github.com/Veeshakhbhatia/LeetCode-Solutions/tree/master/2235-add-two-integers) |
@@ -63,4 +64,12 @@ My Python and SQL problem-solving journey
 |  |
 | ------- |
 | [0292-nim-game](https://github.com/Veeshakhbhatia/LeetCode-Solutions/tree/master/0292-nim-game) |
+## String
+|  |
+| ------- |
+| [0412-fizz-buzz](https://github.com/Veeshakhbhatia/LeetCode-Solutions/tree/master/0412-fizz-buzz) |
+## Simulation
+|  |
+| ------- |
+| [0412-fizz-buzz](https://github.com/Veeshakhbhatia/LeetCode-Solutions/tree/master/0412-fizz-buzz) |
 <!---LeetCode Topics End-->
