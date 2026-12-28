@@ -26,6 +26,7 @@ My Python and SQL problem-solving journey
 ## Math
 |  |
 | ------- |
+| [0292-nim-game](https://github.com/Veeshakhbhatia/LeetCode-Solutions/tree/master/0292-nim-game) |
 | [1025-divisor-game](https://github.com/Veeshakhbhatia/LeetCode-Solutions/tree/master/1025-divisor-game) |
 | [2119-a-number-after-a-double-reversal](https://github.com/Veeshakhbhatia/LeetCode-Solutions/tree/master/2119-a-number-after-a-double-reversal) |
 | [2235-add-two-integers](https://github.com/Veeshakhbhatia/LeetCode-Solutions/tree/master/2235-add-two-integers) |
@@ -42,13 +43,24 @@ My Python and SQL problem-solving journey
 ## Brainteaser
 |  |
 | ------- |
+| [0292-nim-game](https://github.com/Veeshakhbhatia/LeetCode-Solutions/tree/master/0292-nim-game) |
 | [1025-divisor-game](https://github.com/Veeshakhbhatia/LeetCode-Solutions/tree/master/1025-divisor-game) |
 ## Game Theory
 |  |
 | ------- |
+| [0292-nim-game](https://github.com/Veeshakhbhatia/LeetCode-Solutions/tree/master/0292-nim-game) |
 | [1025-divisor-game](https://github.com/Veeshakhbhatia/LeetCode-Solutions/tree/master/1025-divisor-game) |
 ## Impartial Game
 |  |
 | ------- |
+| [0292-nim-game](https://github.com/Veeshakhbhatia/LeetCode-Solutions/tree/master/0292-nim-game) |
 | [1025-divisor-game](https://github.com/Veeshakhbhatia/LeetCode-Solutions/tree/master/1025-divisor-game) |
+## Minimax
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/Veeshakhbhatia/LeetCode-Solutions/tree/master/0292-nim-game) |
+## Nim Game
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/Veeshakhbhatia/LeetCode-Solutions/tree/master/0292-nim-game) |
 <!---LeetCode Topics End-->
