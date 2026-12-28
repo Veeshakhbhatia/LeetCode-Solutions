@@ -27,5 +27,10 @@ My Python and SQL problem-solving journey
 |  |
 | ------- |
 | [2235-add-two-integers](https://github.com/Veeshakhbhatia/LeetCode-Solutions/tree/master/2235-add-two-integers) |
+| [2413-smallest-even-multiple](https://github.com/Veeshakhbhatia/LeetCode-Solutions/tree/master/2413-smallest-even-multiple) |
 | [2469-convert-the-temperature](https://github.com/Veeshakhbhatia/LeetCode-Solutions/tree/master/2469-convert-the-temperature) |
+## Number Theory
+|  |
+| ------- |
+| [2413-smallest-even-multiple](https://github.com/Veeshakhbhatia/LeetCode-Solutions/tree/master/2413-smallest-even-multiple) |
 <!---LeetCode Topics End-->
