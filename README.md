@@ -26,6 +26,7 @@ My Python and SQL problem-solving journey
 ## Math
 |  |
 | ------- |
+| [1025-divisor-game](https://github.com/Veeshakhbhatia/LeetCode-Solutions/tree/master/1025-divisor-game) |
 | [2235-add-two-integers](https://github.com/Veeshakhbhatia/LeetCode-Solutions/tree/master/2235-add-two-integers) |
 | [2413-smallest-even-multiple](https://github.com/Veeshakhbhatia/LeetCode-Solutions/tree/master/2413-smallest-even-multiple) |
 | [2469-convert-the-temperature](https://github.com/Veeshakhbhatia/LeetCode-Solutions/tree/master/2469-convert-the-temperature) |
@@ -33,4 +34,20 @@ My Python and SQL problem-solving journey
 |  |
 | ------- |
 | [2413-smallest-even-multiple](https://github.com/Veeshakhbhatia/LeetCode-Solutions/tree/master/2413-smallest-even-multiple) |
+## Dynamic Programming
+|  |
+| ------- |
+| [1025-divisor-game](https://github.com/Veeshakhbhatia/LeetCode-Solutions/tree/master/1025-divisor-game) |
+## Brainteaser
+|  |
+| ------- |
+| [1025-divisor-game](https://github.com/Veeshakhbhatia/LeetCode-Solutions/tree/master/1025-divisor-game) |
+## Game Theory
+|  |
+| ------- |
+| [1025-divisor-game](https://github.com/Veeshakhbhatia/LeetCode-Solutions/tree/master/1025-divisor-game) |
+## Impartial Game
+|  |
+| ------- |
+| [1025-divisor-game](https://github.com/Veeshakhbhatia/LeetCode-Solutions/tree/master/1025-divisor-game) |
 <!---LeetCode Topics End-->
