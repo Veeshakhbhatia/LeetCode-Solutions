@@ -27,4 +27,5 @@ My Python and SQL problem-solving journey
 |  |
 | ------- |
 | [2235-add-two-integers](https://github.com/Veeshakhbhatia/LeetCode-Solutions/tree/master/2235-add-two-integers) |
+| [2469-convert-the-temperature](https://github.com/Veeshakhbhatia/LeetCode-Solutions/tree/master/2469-convert-the-temperature) |
 <!---LeetCode Topics End-->
